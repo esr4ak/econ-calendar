@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-03",
   "country": "United States",
   "current_month": {
     "2026-12": [
@@ -109,7 +109,7 @@
         "impact_label": "High",
         "event": "Interest Rate",
         "actual": "",
-        "forecast": "",
+        "forecast": "4.25%",
         "previous": "",
         "meaning": "",
         "market_impact": "",
@@ -418,7 +418,7 @@
           "impact_label": "High",
           "event": "Interest Rate",
           "actual": "",
-          "forecast": "",
+          "forecast": "4.25%",
           "previous": "",
           "meaning": "",
           "market_impact": "",
