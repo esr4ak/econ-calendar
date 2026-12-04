@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "country": "United States",
   "current_month": {
     "2026-12": [
@@ -38,12 +38,12 @@
         "impact": 3,
         "impact_label": "High",
         "event": "ISM Hizmet PMI",
-        "actual": "",
+        "actual": "55.8",
         "forecast": "54.5",
         "previous": "54.5",
         "meaning": "ABD ekonomisinin büyük bölümünü oluşturan hizmet sektöründeki satın alma yöneticilerine yapılan ankete dayanır; 50 üzeri büyümeye, 50 altı daralmaya işaret eder.",
         "market_impact": "Hizmet sektörü ABD ekonomisinin en büyük bileşeni olduğu için bu veri genel büyüme görünümü açısından yakından izlenir; beklentinin üzerinde gelmesi genellikle doları ve risk iştahını destekler, altında kalması tam tersi etki yapabilir.",
-        "summary": ""
+        "summary": "Açıklanan veri, piyasa beklentisiyle büyük ölçüde uyumlu geldi; belirgin bir sürpriz olmadığı için piyasa tepkisinin sınırlı kalması bekleniyor."
       },
       {
         "datetime_raw": "Friday, December 04, 2026 08:30",
@@ -340,12 +340,12 @@
           "impact": 3,
           "impact_label": "High",
           "event": "ISM Hizmet PMI",
-          "actual": "",
+          "actual": "55.8",
           "forecast": "54.5",
           "previous": "54.5",
           "meaning": "ABD ekonomisinin büyük bölümünü oluşturan hizmet sektöründeki satın alma yöneticilerine yapılan ankete dayanır; 50 üzeri büyümeye, 50 altı daralmaya işaret eder.",
           "market_impact": "Hizmet sektörü ABD ekonomisinin en büyük bileşeni olduğu için bu veri genel büyüme görünümü açısından yakından izlenir; beklentinin üzerinde gelmesi genellikle doları ve risk iştahını destekler, altında kalması tam tersi etki yapabilir.",
-          "summary": ""
+          "summary": "Açıklanan veri, piyasa beklentisiyle büyük ölçüde uyumlu geldi; belirgin bir sürpriz olmadığı için piyasa tepkisinin sınırlı kalması bekleniyor."
         },
         {
           "datetime_raw": "Friday, December 04, 2026 08:30",
