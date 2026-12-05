@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "country": "United States",
   "current_month": {
     "2026-12": [
@@ -95,7 +95,7 @@
         "impact_label": "High",
         "event": "İkinci El Konut Satışları",
         "actual": "",
-        "forecast": "3.67M",
+        "forecast": "3.65M",
         "previous": "3.75M",
         "meaning": "Bir ay içinde el değiştiren ikinci el konut sayısını gösterir; ABD konut piyasasının büyük bölümünü (yeni konutlardan çok daha fazlasını) oluşturur.",
         "market_impact": "Beklentinin üzerinde gelmesi konut piyasasında ve tüketici güveninde canlılığa işaret eder; mortgage faizlerine oldukça duyarlı olduğu için beklenenden zayıf veri yüksek faiz ortamının etkisini yansıtıyor olabilir.",
@@ -404,7 +404,7 @@
           "impact_label": "High",
           "event": "İkinci El Konut Satışları",
           "actual": "",
-          "forecast": "3.67M",
+          "forecast": "3.65M",
           "previous": "3.75M",
           "meaning": "Bir ay içinde el değiştiren ikinci el konut sayısını gösterir; ABD konut piyasasının büyük bölümünü (yeni konutlardan çok daha fazlasını) oluşturur.",
           "market_impact": "Beklentinin üzerinde gelmesi konut piyasasında ve tüketici güveninde canlılığa işaret eder; mortgage faizlerine oldukça duyarlı olduğu için beklenenden zayıf veri yüksek faiz ortamının etkisini yansıtıyor olabilir.",
