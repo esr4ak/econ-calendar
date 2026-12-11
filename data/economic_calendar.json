@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09",
+  "generated_at": "2026-12-11",
   "country": "United States",
   "current_month": {
     "2026-12": [
@@ -122,12 +122,12 @@
         "impact": 3,
         "impact_label": "High",
         "event": "Çekirdek TÜFE (Aylık)",
-        "actual": "",
+        "actual": "0.2%",
         "forecast": "0.2%",
         "previous": "0.3%",
         "meaning": "Gıda ve enerji gibi oynak kalemler hariç tutularak hesaplanan TÜFE'nin aylık değişimini gösterir; Fed tarafından çekirdek enflasyon trendini görmek için tercih edilir.",
         "market_impact": "Gıda/enerji dışı fiyat baskısının altında yatan trendi yansıttığı için TÜFE'den daha yakından izlenir; beklentinin üzerinde gelmesi şahin, altında kalması güvercin bir sinyal olarak okunabilir.",
-        "summary": ""
+        "summary": "Açıklanan veri, piyasa beklentisiyle büyük ölçüde uyumlu geldi; belirgin bir sürpriz olmadığı için piyasa tepkisinin sınırlı kalması bekleniyor."
       },
       {
         "datetime_raw": "Thursday, December 10, 2026 08:30",
@@ -136,12 +136,12 @@
         "impact": 3,
         "impact_label": "High",
         "event": "Çekirdek TÜFE (Yıllık)",
-        "actual": "",
+        "actual": "2.9%",
         "forecast": "2.9%",
         "previous": "2.6%",
         "meaning": "Gıda ve enerji hariç tutularak hesaplanan TÜFE'nin yıllık değişimini gösterir; Fed'in politika kararlarında en çok referans aldığı enflasyon ölçütlerinden biridir.",
         "market_impact": "Beklentinin üzerinde gelmesi çekirdek enflasyonun inatçı kaldığına işaret ederek Fed'in şahin duruşunu destekler; beklentinin altında kalması gevşeme ihtimalini güçlendirebilir.",
-        "summary": ""
+        "summary": "Açıklanan veri, piyasa beklentisiyle büyük ölçüde uyumlu geldi; belirgin bir sürpriz olmadığı için piyasa tepkisinin sınırlı kalması bekleniyor."
       },
       {
         "datetime_raw": "Thursday, December 10, 2026 08:30",
@@ -150,12 +150,12 @@
         "impact": 3,
         "impact_label": "High",
         "event": "TÜFE (Aylık)",
-        "actual": "",
+        "actual": "-0.1%",
         "forecast": "-0.1%",
         "previous": "0.4%",
         "meaning": "Tüketicilerin satın aldığı mal ve hizmet sepetinin fiyatındaki bir önceki aya göre yüzdesel değişimi gösterir; enflasyonun aylık hızını ölçen temel göstergedir.",
         "market_impact": "Beklentinin üzerinde (daha sıcak) gelmesi enflasyonun öngörülenden inatçı olduğuna işaret ederek Fed'in şahin duruşunu sürdürme ihtimalini artırır ve riskli varlıklar üzerinde baskı yaratabilir; beklentinin altında kalması faiz indirimi beklentilerini güçlendirerek risk iştahını destekleyebilir.",
-        "summary": ""
+        "summary": "Açıklanan veri, piyasa beklentisiyle büyük ölçüde uyumlu geldi; belirgin bir sürpriz olmadığı için piyasa tepkisinin sınırlı kalması bekleniyor."
       },
       {
         "datetime_raw": "Thursday, December 10, 2026 08:30",
@@ -164,12 +164,12 @@
         "impact": 3,
         "impact_label": "High",
         "event": "TÜFE (Yıllık)",
-        "actual": "",
+        "actual": "3.7%",
         "forecast": "3.7%",
         "previous": "3.7%",
         "meaning": "Tüketici fiyatlarının bir önceki yılın aynı dönemine göre yüzdesel değişimini gösterir; Fed'in enflasyon hedefiyle (%2) karşılaştırdığı temel yıllık göstergedir.",
         "market_impact": "Beklentinin üzerinde gelmesi enflasyonun hedeften uzaklaştığına işaret ederek Fed'in sıkı duruşunu koruma ihtimalini artırır; beklentinin altında kalması Fed'in gevşeme alanını genişletebileceği için risk iştahını destekleyebilir.",
-        "summary": ""
+        "summary": "Açıklanan veri, piyasa beklentisiyle büyük ölçüde uyumlu geldi; belirgin bir sürpriz olmadığı için piyasa tepkisinin sınırlı kalması bekleniyor."
       },
       {
         "datetime_raw": "Tuesday, December 15, 2026 08:30",
@@ -431,12 +431,12 @@
           "impact": 3,
           "impact_label": "High",
           "event": "Çekirdek TÜFE (Aylık)",
-          "actual": "",
+          "actual": "0.2%",
           "forecast": "0.2%",
           "previous": "0.3%",
           "meaning": "Gıda ve enerji gibi oynak kalemler hariç tutularak hesaplanan TÜFE'nin aylık değişimini gösterir; Fed tarafından çekirdek enflasyon trendini görmek için tercih edilir.",
           "market_impact": "Gıda/enerji dışı fiyat baskısının altında yatan trendi yansıttığı için TÜFE'den daha yakından izlenir; beklentinin üzerinde gelmesi şahin, altında kalması güvercin bir sinyal olarak okunabilir.",
-          "summary": ""
+          "summary": "Açıklanan veri, piyasa beklentisiyle büyük ölçüde uyumlu geldi; belirgin bir sürpriz olmadığı için piyasa tepkisinin sınırlı kalması bekleniyor."
         },
         {
           "datetime_raw": "Thursday, December 10, 2026 08:30",
@@ -445,12 +445,12 @@
           "impact": 3,
           "impact_label": "High",
           "event": "Çekirdek TÜFE (Yıllık)",
-          "actual": "",
+          "actual": "2.9%",
           "forecast": "2.9%",
           "previous": "2.6%",
           "meaning": "Gıda ve enerji hariç tutularak hesaplanan TÜFE'nin yıllık değişimini gösterir; Fed'in politika kararlarında en çok referans aldığı enflasyon ölçütlerinden biridir.",
           "market_impact": "Beklentinin üzerinde gelmesi çekirdek enflasyonun inatçı kaldığına işaret ederek Fed'in şahin duruşunu destekler; beklentinin altında kalması gevşeme ihtimalini güçlendirebilir.",
-          "summary": ""
+          "summary": "Açıklanan veri, piyasa beklentisiyle büyük ölçüde uyumlu geldi; belirgin bir sürpriz olmadığı için piyasa tepkisinin sınırlı kalması bekleniyor."
         },
         {
           "datetime_raw": "Thursday, December 10, 2026 08:30",
@@ -459,12 +459,12 @@
           "impact": 3,
           "impact_label": "High",
           "event": "TÜFE (Aylık)",
-          "actual": "",
+          "actual": "-0.1%",
           "forecast": "-0.1%",
           "previous": "0.4%",
           "meaning": "Tüketicilerin satın aldığı mal ve hizmet sepetinin fiyatındaki bir önceki aya göre yüzdesel değişimi gösterir; enflasyonun aylık hızını ölçen temel göstergedir.",
           "market_impact": "Beklentinin üzerinde (daha sıcak) gelmesi enflasyonun öngörülenden inatçı olduğuna işaret ederek Fed'in şahin duruşunu sürdürme ihtimalini artırır ve riskli varlıklar üzerinde baskı yaratabilir; beklentinin altında kalması faiz indirimi beklentilerini güçlendirerek risk iştahını destekleyebilir.",
-          "summary": ""
+          "summary": "Açıklanan veri, piyasa beklentisiyle büyük ölçüde uyumlu geldi; belirgin bir sürpriz olmadığı için piyasa tepkisinin sınırlı kalması bekleniyor."
         },
         {
           "datetime_raw": "Thursday, December 10, 2026 08:30",
@@ -473,12 +473,12 @@
           "impact": 3,
           "impact_label": "High",
           "event": "TÜFE (Yıllık)",
-          "actual": "",
+          "actual": "3.7%",
           "forecast": "3.7%",
           "previous": "3.7%",
           "meaning": "Tüketici fiyatlarının bir önceki yılın aynı dönemine göre yüzdesel değişimini gösterir; Fed'in enflasyon hedefiyle (%2) karşılaştırdığı temel yıllık göstergedir.",
           "market_impact": "Beklentinin üzerinde gelmesi enflasyonun hedeften uzaklaştığına işaret ederek Fed'in sıkı duruşunu koruma ihtimalini artırır; beklentinin altında kalması Fed'in gevşeme alanını genişletebileceği için risk iştahını destekleyebilir.",
-          "summary": ""
+          "summary": "Açıklanan veri, piyasa beklentisiyle büyük ölçüde uyumlu geldi; belirgin bir sürpriz olmadığı için piyasa tepkisinin sınırlı kalması bekleniyor."
         }
       ]
     },
@@ -750,12 +750,12 @@
         "impact": 3,
         "impact_label": "High",
         "event": "İkinci El Konut Satışları",
-        "actual": "3.75M",
+        "actual": "3.72M",
         "forecast": "3.85M",
         "previous": "3.97M",
         "meaning": "Bir ay içinde el değiştiren ikinci el konut sayısını gösterir; ABD konut piyasasının büyük bölümünü (yeni konutlardan çok daha fazlasını) oluşturur.",
         "market_impact": "Beklentinin üzerinde gelmesi konut piyasasında ve tüketici güveninde canlılığa işaret eder; mortgage faizlerine oldukça duyarlı olduğu için beklenenden zayıf veri yüksek faiz ortamının etkisini yansıtıyor olabilir.",
-        "summary": "Açıklanan veri, piyasa beklentisiyle büyük ölçüde uyumlu geldi; belirgin bir sürpriz olmadığı için piyasa tepkisinin sınırlı kalması bekleniyor."
+        "summary": "Açıklanan veri, piyasa beklentisinin altında kalarak bu alanda öngörülenden zayıf bir görünüme işaret etti; bu durum Fed'in gevşek para politikasına yönelme ihtimalini güçlendirebileceği için riskli varlıkları destekleyebilirken doları baskılayabilir."
       },
       {
         "datetime_raw": "Friday, November 13, 2026 08:30",
