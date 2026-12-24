@@ -820,7 +820,7 @@
         "impact": 3,
         "impact_label": "High",
         "event": "Kişisel Harcamalar (Aylık)",
-        "actual": "0.3%",
+        "actual": "0.2%",
         "forecast": "0.4%",
         "previous": "0.6%",
         "meaning": "Hane halklarının bir ay içindeki toplam tüketim harcamalarındaki yüzdesel değişimi gösterir; ABD GSYH'sinin en büyük bileşeni olan tüketici harcamalarını doğrudan ölçer.",
@@ -836,7 +836,7 @@
         "event": "Çekirdek PCE Fiyat Endeksi (Aylık)",
         "actual": "0.3%",
         "forecast": "0.3%",
-        "previous": "0.3%",
+        "previous": "0.4%",
         "meaning": "Fed'in enflasyon hedeflemesinde resmi olarak esas aldığı, gıda ve enerji hariç kişisel tüketim harcamaları fiyat endeksinin aylık değişimidir.",
         "market_impact": "Fed'in en çok önem verdiği enflasyon göstergesi olduğu için piyasa tepkisi genellikle güçlüdür; beklentinin üzerinde gelmesi şahin, altında kalması güvercin bir sinyal olarak okunur.",
         "summary": "Açıklanan veri, piyasa beklentisiyle büyük ölçüde uyumlu geldi; belirgin bir sürpriz olmadığı için piyasa tepkisinin sınırlı kalması bekleniyor."
@@ -848,7 +848,7 @@
         "impact": 3,
         "impact_label": "High",
         "event": "Kişisel Gelir (Aylık)",
-        "actual": "0.7%",
+        "actual": "0.8%",
         "forecast": "0.4%",
         "previous": "0.3%",
         "meaning": "Hane halklarının bir ay içinde elde ettiği toplam gelirdeki yüzdesel değişimi gösterir; tüketici harcama kapasitesinin öncü göstergelerinden biridir.",
@@ -1130,12 +1130,12 @@
         "impact": 3,
         "impact_label": "High",
         "event": "Çekirdek PCE Fiyat Endeksi (Aylık)",
-        "actual": "0.3%",
+        "actual": "0.4%",
         "forecast": "0.3%",
         "previous": "0.3%",
         "meaning": "Fed'in enflasyon hedeflemesinde resmi olarak esas aldığı, gıda ve enerji hariç kişisel tüketim harcamaları fiyat endeksinin aylık değişimidir.",
         "market_impact": "Fed'in en çok önem verdiği enflasyon göstergesi olduğu için piyasa tepkisi genellikle güçlüdür; beklentinin üzerinde gelmesi şahin, altında kalması güvercin bir sinyal olarak okunur.",
-        "summary": "Açıklanan veri, piyasa beklentisiyle büyük ölçüde uyumlu geldi; belirgin bir sürpriz olmadığı için piyasa tepkisinin sınırlı kalması bekleniyor."
+        "summary": "Açıklanan veri, piyasa beklentisinin üzerinde gelerek bu alandaki baskının öngörülenden güçlü olduğuna işaret etti; bu tür sürpriz yüksek okumalar Fed'in şahin duruşunu sürdürme ihtimalini artırdığı için riskli varlıklar üzerinde baskı yaratabilir."
       },
       {
         "datetime_raw": "Thursday, October 29, 2026 08:30",
